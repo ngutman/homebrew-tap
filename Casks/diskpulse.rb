@@ -1,6 +1,6 @@
 cask "diskpulse" do
-  version "0.4.0"
-  sha256 "27dccb29b6d27de428c81d1b59ab66f9519d7e0bfa29a5a2508c0a14cf387c71"
+  version "0.4.1"
+  sha256 "d7a24089d78e8127655e247046399f29b4e0c66baf952214c08ec86c3262744c"
 
   url "https://github.com/ngutman/diskpulse/releases/download/v#{version}/DiskPulse-#{version}-arm64.dmg"
   name "DiskPulse"
