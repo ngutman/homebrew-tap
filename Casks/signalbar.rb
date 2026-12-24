@@ -1,6 +1,6 @@
 cask "signalbar" do
-  version "0.2.1"
-  sha256 "4b2ebcba740046c704c2a21e3a66355fb2956104880043c173bb9b9e735a62c9"
+  version "0.3.0"
+  sha256 "893d3581b8f9a57368a5a9806a58b56b86bf6b05a058773a84c8f4cba7d0dd7d"
 
   url "https://github.com/ngutman/signalbar/releases/download/v#{version}/SignalBar-#{version}.zip"
   name "SignalBar"
